@@ -29,7 +29,7 @@ LIMIT 1;
 SELECT * FROM cities ci
 JOIN countries co ON co.capital = ci.id
 WHERE co.code = 'QAT' ;
--- Doha
+-- 2973
 
 -- Clue #3
 -- The message says: "My next stop is another GCC country. Arabic is official
@@ -54,8 +54,7 @@ AND c.governmentform = 'Emirate Federation';
 SELECT * FROM cities ci
 JOIN countries co ON ci.countrycode = co.code
 WHERE co.code = 'ARE' AND ci.name ILIKE'Aj%';
-
-
+--68
 
 -- Clue #5
 -- The city from Clue #4 was a decoy. A damaged luggage tag begins with "Sh",
@@ -90,11 +89,11 @@ WHERE co.code = 'ARE' ;
 -- Find the city with this population and you will find the Kid
 
 -- Write SQL query here
-SELECT * FROM countries co
-JOIN cities ci ON co.code = ci.countrycode
+SELECT * FROM cities ci
+JOIN countries co ON co.code = ci.countrycode
 WHERE ci.population = 148005;
--- BHR
+-- 149 Manama
 
 -- FINAL QUESTION
 -- In which city should Conan wait for Kaito Kid?
-BHR
+Manama
